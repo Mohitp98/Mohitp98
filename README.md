@@ -22,12 +22,6 @@ Architecting a cloud-native, event-driven enrollment platform (Kafka, Java/Sprin
 <code><a href="https://www.docker.com/" target="_blank"><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png"></a></code>
 <code><a href="https://redis.io/" target="_blank"><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/redis/redis.png"></a></code>
 
-**🏆 Key achievements:**
-
-- Architected a Kafka-based enrollment platform (Java, Spring Boot, AKS) — collapsed processing of 250K healthcare records from 1+ week to 2–3 hours via partitioning, idempotent consumers, and Resilience4j fault-tolerance.
-- Tripled asset-update throughput via Step Functions state-machine concurrency (Everpure).
-- Uncovered ~15% platform-wide underbilling at Lingk.io through a worker-pool monitoring system, directly lifting recurring revenue.
-
 **💬 Ask me about:**
 
 ![Golang](https://img.shields.io/badge/Golang-007d9c?style=flat-square&logo=Go&logoColor=white)
@@ -51,19 +45,6 @@ Architecting a cloud-native, event-driven enrollment platform (Kafka, Java/Sprin
 **🎓 Certifications:**
 
 Programming with Go — University of California, Irvine
-
-<div align="center">
-  
-![](https://github.com/Mohitp98/github-stats/blob/master/generated/overview.svg)
-![](https://github.com/Mohitp98/github-stats/blob/master/generated/languages.svg)
-
-</div>
-
-<div align="center">
-
-![](https://github-readme-streak-stats.herokuapp.com?user=Mohitp98&theme=default&hide_border=true)
-
-</div>
 
 <div align="center">
 
