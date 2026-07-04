@@ -55,9 +55,3 @@ Programming with Go — University of California, Irvine
 [![Email](https://img.shields.io/badge/Email-720e9e?style=for-the-badge&logo=yahoo&logoColor=white)](mailto:mohit.in@yahoo.com)
 
 </div>
-
-<div align="center">
-
-[![Visitors](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FMohitp98)](https://hits.seeyoufarm.com)
-
-</div>
