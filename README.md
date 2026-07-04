@@ -14,8 +14,8 @@ Consultant III at <a href="https://www.infracloud.io/" target="_blank"><b>@infra
 
 **🌱 Currently working on:**
 
-Architecting a cloud-native, event-driven enrollment platform (Kafka, Java/Spring Boot, Azure Kubernetes Service) processing 250K+ healthcare records.
 
+<code><a href="https://go.dev/" target="_blank"><img height="35" src="https://www.vectorlogo.zone/logos/golang/golang-icon.svg"></a></code>
 <code><a href="https://kafka.apache.org/" target="_blank"><img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg"></a></code>
 <code><a href="https://spring.io/projects/spring-boot" target="_blank"><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/spring-boot/spring-boot.png"></a></code>
 <code><a href="https://kubernetes.io/" target="_blank"><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kubernetes/kubernetes.png"></a></code>
